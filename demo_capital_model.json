@@ -1,0 +1,25 @@
+{
+  "accuracy": 0.8852009668336199,
+  "f1_macro": 0.7908983241016588,
+  "n_features": 262144,
+  "clients": 5,
+  "rounds": 10,
+  "classes": [
+    "Creative Capital",
+    "Cultural Capital",
+    "Digital Capital",
+    "Economic Capital",
+    "Emotional Capital",
+    "Experiential Capital",
+    "Human Leadership Capital",
+    "Intellectual Capital",
+    "Organizational Capital",
+    "Physical Capital",
+    "Psychological Capital",
+    "Religious Capital",
+    "Reputational Capital",
+    "Social Capital",
+    "Spiritual Capital",
+    "Temporal Capital"
+  ]
+}

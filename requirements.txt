@@ -1,0 +1,7 @@
+streamlit>=1.66
+fastapi
+uvicorn
+scikit-learn
+numpy
+scipy
+pandas

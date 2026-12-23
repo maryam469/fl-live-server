@@ -1,0 +1,36 @@
+# Theme for the live federated learning CLIENT apps (Client 1 / Client 2).
+# Dark theme (same navy look as the server dashboard) with a dark-blue
+# "Connection" sidebar. Light text on every surface so everything is readable.
+# (Used when the client is started from this folder, e.g. with start_client.bat.)
+
+[theme]
+base = "dark"
+primaryColor = "#2563eb"
+backgroundColor = "#0f172a"
+secondaryBackgroundColor = "#1e293b"
+textColor = "#e5e7eb"
+linkColor = "#38bdf8"
+codeBackgroundColor = "#1e293b"
+codeTextColor = "#e5e7eb"
+borderColor = "#334155"
+showWidgetBorder = true
+baseRadius = "medium"
+font = "sans-serif"
+dataframeHeaderBackgroundColor = "#1e3a8a"
+dataframeHeaderTextColor = "#ffffff"
+dataframeBorderColor = "#334155"
+showSidebarBorder = true
+
+[theme.sidebar]
+backgroundColor = "#0b2a6f"
+secondaryBackgroundColor = "#123a8c"
+textColor = "#f1f5f9"
+borderColor = "#3b82f6"
+codeBackgroundColor = "#123a8c"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+fileWatcherType = "none"
+runOnSave = false
